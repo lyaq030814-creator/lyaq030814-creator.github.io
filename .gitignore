@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+
+# Keep superseded and unused media local; they are not part of the public site.
+public/media/portrait-campus-1.jpg
+public/media/portrait-campus-2.jpg
+public/media/portrait-campus-3.jpg
+public/media/portrait-dark.JPG
+public/media/resume-qr.png
+public/media/work-aydos.png
+public/media/work-bestfics-youtube.png
+public/media/work-travel-site.png
